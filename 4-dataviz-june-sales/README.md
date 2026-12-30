@@ -9,7 +9,7 @@ June sales were about twice any other month. Before crediting a campaign, market
 ## Data & Tools
 
 - **Data:** simulated online store data, 1 January to 13 August 2022. It has 3,202 orders, 2,359 customers and Rp5.14B in sales value.
-- **Tools:** Python (pandas, Matplotlib) for the analysis, plus a two-page dashboard design
+- **Tools:** Python (pandas, Matplotlib) for the analysis, Data Studio for a two-page report
 - **Preparation:** fixed swapped dates, trimmed extra spaces in product names, and agreed on how to define sales value, net profit and average order value
 
 ## Key Insights
@@ -27,7 +27,7 @@ June sales were about twice any other month. Before crediting a campaign, market
 
 ## Dashboard
 
-This is the dashboard design, built with the project's data. It is not a live dashboard.
+[Open the live Data Studio report](https://datastudio.google.com/reporting/de52abf1-e628-41ec-b194-80ec4dadb77a). No sign-in is needed, and the filters work. The report is in Indonesian.
 
 ![Sales trend page](images/dashboard_1.png)
 

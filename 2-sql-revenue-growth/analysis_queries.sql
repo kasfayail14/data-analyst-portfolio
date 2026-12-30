@@ -84,7 +84,7 @@ SELECT (SELECT COUNT(*) FROM e)                            AS event_tercatat,
 
 
 -- #####################################################################
--- BAGIAN B. DATA BERSIH UNTUK DATA STUDIO (3 view)
+-- BAGIAN B. DATA BERSIH UNTUK DASHBOARD (3 view)
 --   security_invoker = true: view tetap mengikuti aturan akses tabel asal,
 --   jadi data tidak terbuka lewat API Supabase.
 -- #####################################################################
@@ -292,7 +292,7 @@ ORDER BY 3 DESC;
 
 -- #####################################################################
 -- BAGIAN D. EKSPOR
---   Ketiga CSV sudah disiapkan di folder data-studio, jadi langkah ini
+--   Ketiga CSV sudah disiapkan di folder data, jadi langkah ini
 --   opsional. Bila ingin mengekspor sendiri, jalankan satu per satu, lalu
 --   unduh hasilnya sebagai CSV. Pastikan batas baris (LIMIT) di SQL Editor
 --   tidak memotong hasil: v_order_bersih harus 22.812 baris.

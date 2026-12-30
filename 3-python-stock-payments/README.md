@@ -9,7 +9,7 @@ The warehouse wanted to know which categories were slowing down. Marketing wante
 ## Data & Tools
 
 - **Data:** simulated online store data, July 2021 to August 2022. It has 5,884 order lines, 3,998 customers and 15 categories.
-- **Tools:** Python (pandas, Matplotlib) in Google Colab
+- **Tools:** Python (pandas, Matplotlib) in Google Colab, Microsoft Excel for the dashboard
 - **Preparation:** joined four tables, fixed 2,200 dates with day and month swapped, and compared units per day because 2021 has fewer days of data
 
 ## Key Insights
@@ -27,7 +27,9 @@ The warehouse wanted to know which categories were slowing down. Marketing wante
 
 ## Dashboard
 
-This is the dashboard design, built with the project's data. It is not a live dashboard.
+[Download the Excel workbook](stock_payments_dashboard.xlsx) and open it in Microsoft Excel on a computer to use the filter buttons. It has three pages of charts and a page of insights.
+
+The images here are previews rendered from the workbook.
 
 ![Unpaid orders page](images/dashboard_2.png)
 
@@ -35,4 +37,5 @@ More pages: [products and stock](images/dashboard_1.png), [campaign](images/dash
 
 ## Files
 
+- [`stock_payments_dashboard.xlsx`](stock_payments_dashboard.xlsx): the Excel dashboard, with the data and formulas behind it
 - [`stock_and_payments.ipynb`](stock_and_payments.ipynb): full analysis with results. It loads its data from a public link, so it runs in Google Colab without uploading anything.
